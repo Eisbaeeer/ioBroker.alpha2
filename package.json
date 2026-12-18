@@ -41,7 +41,7 @@
         "@iobroker/eslint-config": "^2.3.4",
         "@iobroker/testing": "^6.3.4",
         "@types/node": "^22.20.8",
-        "typescript": "~6.0.3"
+        "typescript": "~7.0.2"
     },
     "overrides": {
         "mocha": {
