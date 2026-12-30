@@ -200,7 +200,7 @@ The integration tests need a path without spaces. The tests use an invented base
 
 The MIT License (MIT)
 
-Copyright (c) 2026 djlex83 <dj-lex@gmx.de>  
+Copyright (c) 2026-2027 djlex83 <dj-lex@gmx.de>  
 Copyright (c) 2018-2021 Eisbaeeer <eisbaeeer@gmail.com>
 
 See [LICENSE](LICENSE). Möhlenhoff and Alpha 2 are trademarks of their owners; this project is not
